@@ -46,6 +46,7 @@ Top-performing locations.
 
 🎯 Purpose
 This dashboard provides a 360° view of the e-commerce business, enabling managers to:
+screenshot /demo https://github.com/Nikhilsharma-21/powerbi-e-dashboard/blob/main/Screenshot%202026-05-02%20155623.png
 
 Identify top-performing products and campaigns.
 
